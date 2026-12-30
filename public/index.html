@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Recall Loop prototype</title>
+<meta name="claude:search" content="Interactive phone prototype of Recall Loop, a student concept for Gemini Notebook. You keep key ideas from a lecture, answer short recall questions, get a hint and a slide, take a weekly memory check, and open a live metrics and guardrails panel. Navy and blue study app with notebook margins; similar to spaced repetition or flashcard apps.">
+<meta name="description" content="Recall Loop: five minutes a day that keep what a course has taught you. A student concept for Product Decode 2026.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#005a9c">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="stage">
+  <aside class="guide" aria-label="About this demo">
+    <h1>Recall Loop</h1>
+    <p class="lede">Five minutes a day that keep what a course has taught you.</p>
+    <p class="fine"><b>The Gemini app teaches. Gemini Notebook keeps what a course has taught.</b></p>
+    <p class="fine">A student concept for Gemini Notebook, made for Product Decode 2026. It is not a Google product and is not connected to one.</p>
+    <nav id="steps" aria-label="Demo steps"></nav>
+    <div id="clock"></div>
+  </aside>
+  <div class="strip" id="strip"></div>
+  <main class="phone" id="phone" aria-label="Phone">
+    <div class="statusbar" aria-hidden="true"><span id="sb-time">8:30</span><span class="sb-icons"><i></i><i></i><i></i></span></div>
+    <div class="screen" id="screen"></div>
+    <div id="sheet-root"></div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </main>
+  <section class="notes" id="notes" aria-label="Behind this screen"></section>
+</div>
+<div id="overlay"></div>
+<noscript><p style="padding:24px;background:#fff">This prototype needs JavaScript. Turn it on and reload the page.</p></noscript>
+<script src="content.js"></script>
+<script src="engine.js"></script>
+<script src="grader.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
