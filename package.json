@@ -1,0 +1,9 @@
+{
+  "name": "recall-loop",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Recall Loop v1: clickable prototype for Product Decode 2026",
+  "main": "server.js",
+  "scripts": { "dev": "node server.js", "start": "node server.js", "build": "node -e \"\"", "test": "node --test tests/engine.test.js tests/marking.test.js tests/server.test.js", "eval": "node eval/run_eval.js", "standalone": "node tools/build-standalone.js", "check:gemini": "node eval/check_gemini.js" },
+  "engines": { "node": ">=20" }
+}
